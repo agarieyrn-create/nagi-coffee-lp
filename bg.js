@@ -109,7 +109,7 @@
     g.clearRect(0, 0, W, H);
     var cx = W * (m ? .5 : .52), unit = Math.min(W * (m ? 1 : .62), H);
     var strength = m ? .32 : .38;   /* 豆と粉の濃さ（数字を小さくすると薄くなる） */
-    var quiet = m ? .24 : .32;    /* カップの濃さ */
+    var quiet = m ? .14 : .16;    /* カップの濃さ（文字に重なるので薄め） */
 
     /* 1. 豆が舞い、中央の渦に吸い込まれて挽かれる */
     var gather = ramp(.35, 1.1, S), beanA = 1 - ramp(.95, 1.35, S);
