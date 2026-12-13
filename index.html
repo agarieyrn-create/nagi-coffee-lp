@@ -118,6 +118,17 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute)}
 <link rel="stylesheet" href="motion.css">
 <link rel="preload" as="image" href="images/hero.webp">
 <link rel="stylesheet" href="extra.css">
+
+<style>
+.detail-gallery{background:#f3e9d8;color:#302820;padding:clamp(42px,7vw,92px) 0}
+.detail-gallery .detail-lead{margin:0 0 24px;max-width:64ch;line-height:1.75}
+.detail-gallery .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
+.detail-gallery figure{margin:0;min-width:0}
+.detail-gallery figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.detail-gallery figcaption{padding:8px 0 0;font-size:.88rem;line-height:1.45;letter-spacing:.03em}
+.detail-gallery small{display:block;margin-top:18px;font-size:.73rem}
+@media(max-width:720px){.detail-gallery .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <header>
@@ -232,6 +243,21 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute)}
         <p class="lead">北谷の海の近くで育ちました。ここで過ごす時間が、誰かの一日のよい思い出になればと、このカフェを始めました。初めての方も、お気軽にお越しください。</p>
         <p class="name">玉城 あおい<span>オーナー・バリスタ（架空の人物）</span></p>
       </div>
+    </div>
+  </section>
+
+  
+  <section class="detail-gallery" aria-labelledby="detail-gallery-title">
+    <div class="wrap">
+      <h2 id="detail-gallery-title">窓辺と、カウンターの向こう</h2>
+      <p class="detail-lead">海側の席から、コーヒーを淹れる前のひと手間まで。</p>
+      <div class="detail-grid">
+        <figure><img width="760" height="504" src="images/detail-window.webp" alt="海がのぞく窓側の席" loading="lazy" decoding="async"><figcaption>海がのぞく窓側の席</figcaption></figure>
+        <figure><img width="760" height="504" src="images/detail-coffee-weigh.webp" alt="一杯分の豆を量る" loading="lazy" decoding="async"><figcaption>一杯分の豆を量る</figcaption></figure>
+        <figure><img width="760" height="504" src="images/detail-shopfront.webp" alt="店先に着いたら" loading="lazy" decoding="async"><figcaption>店先に着いたら</figcaption></figure>
+        <figure><img width="760" height="504" src="images/detail-pastry-counter.webp" alt="カウンターの焼き菓子" loading="lazy" decoding="async"><figcaption>カウンターの焼き菓子</figcaption></figure>
+      </div>
+      <small>掲載写真は、架空の制作例に合わせたAI生成イメージです。</small>
     </div>
   </section>
 
