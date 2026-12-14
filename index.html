@@ -129,6 +129,15 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute)}
 .detail-gallery small{display:block;margin-top:18px;font-size:.73rem}
 @media(max-width:720px){.detail-gallery .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style>
+h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
+.pf-path{background:#fdf5f1;color:#252b28;font:500 15px/1.55 system-ui,sans-serif;padding:18px 5%;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 4vw;position:relative;z-index:1}
+.pf-path a,a.pf-home{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:inherit;font:inherit;text-decoration:none}
+.pf-path a:hover,a.pf-home:hover{text-decoration:underline;text-underline-offset:5px}
+.pf-path a img{position:static;width:clamp(78px,9vw,130px);height:auto;aspect-ratio:1.6;object-fit:cover;opacity:1}
+a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
+</style>
 </head>
 <body>
 <header>
@@ -159,7 +168,11 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute)}
     </div>
   </div>
 
-  <section class="about" data-bg="#f8f5ef">
+  
+<div class="pf-path"><a href="#menu"><img src="images/food.webp" alt="" loading="lazy" decoding="async">メニューと価格 →</a>
+<a href="#terrace"><img src="images/terrace.webp" alt="" loading="lazy" decoding="async">テラス席の様子 →</a>
+<a class="pf-home" href="https://agarieyrn-create.github.io/#work-nagi-coffee-lp">← 制作実績一覧に戻る</a></div>
+<section class="about" data-bg="#f8f5ef">
     <div class="wrap grid">
       <div>
         <p class="label">01　お店のこと</p>
@@ -290,7 +303,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute)}
 </main>
 
 <footer>
-  <div class="wrap">このページは、架空のカフェ「Nagi Coffee」によるデザイン制作例です。住所・電話番号・料金・人物を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/">制作サイト一覧へ戻る</a></p></div>
+  <div class="wrap">このページは、架空のカフェ「Nagi Coffee」によるデザイン制作例です。住所・電話番号・料金・人物を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/#work-nagi-coffee-lp">制作サイト一覧へ戻る</a></p></div>
 </footer>
 
 <nav class="bar" aria-label="お店への連絡">
