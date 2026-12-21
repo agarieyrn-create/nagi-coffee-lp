@@ -15,7 +15,7 @@
 :root{--paper:#f3eee5;--paper2:#e9e1d2;--sea:#17414a;--ink:#2b2a27;--mute:#77716a;--line:#cfc4b2;--max:1160px;--g:24px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:"Noto Sans JP",sans-serif;background:var(--paper);color:var(--ink);line-height:2;font-size:15.5px;-webkit-font-smoothing:antialiased}
+body{font-family:"Noto Sans JP",sans-serif;background:var(--paper);color:var(--ink);line-height:2;font-size:15.5px;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
@@ -51,7 +51,7 @@ h2{font-family:"Shippori Mincho",serif;font-weight:600;font-size:clamp(24px,3vw,
 section{padding:130px 0}
 
 /* about */
-.about .grid{display:grid;grid-template-columns:auto 1fr 5fr;gap:56px;align-items:start}
+.about .grid{display:grid;grid-template-columns:auto 2fr 5fr;gap:56px;align-items:start}
 .about h2{writing-mode:vertical-rl;font-size:clamp(24px,2.6vw,32px);letter-spacing:.2em;line-height:2;height:max-content}
 .about .txt{padding-top:20px}
 .about .txt p{max-width:24em}
@@ -107,7 +107,8 @@ section{padding:130px 0}
 .terrace .cap .it{font-size:clamp(56px,9vw,120px);line-height:1;display:block}
 .terrace .cap p{font-family:"Shippori Mincho",serif;font-weight:600;font-size:clamp(18px,2vw,22px);letter-spacing:.12em;margin-top:10px}
 .terrace .cap small{display:block;font-size:13px;margin-top:4px;letter-spacing:.06em}
-.terrace::after{content:"";position:absolute;inset:0;background:rgba(10,28,32,.18);pointer-events:none}
+.terrace::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,28,32,.5),rgba(10,28,32,.05) 55%);pointer-events:none}
+.terrace .cap{text-shadow:0 1px 10px rgba(0,0,0,.35)}
 .terrace .cap{z-index:2}
 
 /* takeout */
@@ -145,7 +146,7 @@ section{padding:130px 0}
 .hours{width:100%;border-collapse:collapse;font-size:15px}
 .hours caption{text-align:left;font-family:"Shippori Mincho",serif;font-weight:600;font-size:18px;margin-bottom:12px}
 .hours th,.hours td{border-bottom:1px solid var(--line);padding:12px 4px;text-align:left;font-weight:400}
-.hours th{width:5em;color:var(--mute)}
+.hours th{width:6.5em;color:var(--mute);white-space:nowrap}
 .hours tr.off td{color:#a4523a}
 .info dl>div{display:grid;grid-template-columns:5em 1fr;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
 .info dt{color:var(--mute)}
